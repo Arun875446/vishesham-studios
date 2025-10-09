@@ -63,8 +63,13 @@ const LoadingScreen = ({ onLoadingComplete }: LoadingScreenProps) => {
   }, [onLoadingComplete]);
 
   return (
+    // <div
+    //   className={`fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-br from-black via-gray-900 to-black transition-opacity duration-500 overflow-hidden ${
+    //     isVisible ? "opacity-100" : "opacity-0"
+    //   }`}
+    // >
     <div
-      className={`fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-br from-black via-gray-900 to-black transition-opacity duration-500 overflow-hidden ${
+      className={`fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-br from-gray-100 via-gray-300 to-gray-100 transition-opacity duration-500 overflow-hidden ${
         isVisible ? "opacity-100" : "opacity-0"
       }`}
     >
@@ -87,10 +92,10 @@ const LoadingScreen = ({ onLoadingComplete }: LoadingScreenProps) => {
           <Camera className="w-20 h-20 text-gold mx-auto drop-shadow-[0_0_15px_rgba(255,215,0,0.6)]" />
         </div>
         <div className="space-y-2">
-          <h1 className="text-4xl md:text-6xl font-display font-bold animate-fadeUp bg-gradient-to-r from-amber-400 via-pink-500 to-purple-600 bg-clip-text text-transparent animate-gradientFlow">
+          <h1 className="text-4xl md:text-6xl font-display font-bold animate-fadeUp bg-gradient-to-r from-amber-400 via-orange-400 to-orange-700 bg-clip-text text-transparent animate-gradientFlow">
             Vishesham
           </h1>
-          <p className="text-lg md:text-xl font-light tracking-wider animate-fadeUp delay-200 bg-gradient-to-r from-yellow-300 via-orange-400 to-red-500 bg-clip-text text-transparent animate-gradientFlow">
+          <p className="text-lg md:text-xl font-light tracking-wider animate-fadeUp delay-200 bg-gradient-to-r from-amber-300 via-pink-400 to-purple-500 bg-clip-text text-transparent animate-gradientFlow">
             Photography Studio
           </p>
         </div>
