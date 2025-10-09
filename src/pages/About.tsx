@@ -44,7 +44,7 @@
 //     <main className="pt-20 min-h-screen bg-gradient-section">
 //       <div className="container mx-auto px-6 py-20">
 //         <div ref={heroRef} className="text-center mb-16">
-//           <h1 className="text-5xl md:text-7xl font-display font-bold text-secondary mb-6">
+//           <h1 className="text-5xl md:text-7xl font-display font-bold text-gray-700 mb-6">
 //             About Vishesham
 //           </h1>
 //           <p className="text-xl text-gold/90 max-w-3xl mx-auto">
@@ -58,7 +58,7 @@
 //               <div className="p-3 rounded-full bg-gold/10 border border-gold/20">
 //                 <Eye className="w-6 h-6 text-gold" />
 //               </div>
-//               <h2 className="text-3xl font-display font-semibold text-secondary">Our Vision</h2>
+//               <h2 className="text-3xl font-display font-semibold text-gray-700">Our Vision</h2>
 //             </div>
 //             <p className="text-muted-foreground leading-relaxed text-lg">
 //               At Vishesham Photography, we believe that photography is more than just capturing images—it's about
@@ -73,7 +73,7 @@
 //               <div className="p-3 rounded-full bg-gold/10 border border-gold/20">
 //                 <Camera className="w-6 h-6 text-gold" />
 //               </div>
-//               <h2 className="text-3xl font-display font-semibold text-secondary">Our Approach</h2>
+//               <h2 className="text-3xl font-display font-semibold text-gray-700">Our Approach</h2>
 //             </div>
 //             <p className="text-muted-foreground leading-relaxed text-lg mb-4">
 //               We specialize in a diverse range of photography services, from intimate wedding ceremonies to
@@ -91,7 +91,7 @@
 //               <div className="p-3 rounded-full bg-gold/10 border border-gold/20">
 //                 <Award className="w-6 h-6 text-gold" />
 //               </div>
-//               <h2 className="text-3xl font-display font-semibold text-secondary">Why Choose Us</h2>
+//               <h2 className="text-3xl font-display font-semibold text-gray-700">Why Choose Us</h2>
 //             </div>
 //             <ul className="space-y-4 text-muted-foreground text-lg">
 //               <li className="flex items-start space-x-3">
@@ -188,7 +188,7 @@ const About = () => {
         <div className="text-center mb-16">
           <h1
             ref={heroRef}
-            className="text-5xl md:text-7xl font-display font-bold text-secondary mb-6 overflow-hidden"
+            className="text-5xl md:text-7xl font-display font-bold text-gray-700 mb-6 overflow-hidden"
           >
             {"About Vishesham".split("").map((char, i) => (
               <span key={i} className="inline-block">
@@ -211,7 +211,7 @@ const About = () => {
               <div className="p-3 rounded-full bg-gold/10 border border-gold/20">
                 <Eye className="w-6 h-6 text-gold" />
               </div>
-              <h2 className="text-3xl font-display font-semibold text-secondary">
+              <h2 className="text-3xl font-display font-semibold text-gray-700">
                 Our Vision
               </h2>
             </div>
@@ -230,7 +230,7 @@ const About = () => {
               <div className="p-3 rounded-full bg-gold/10 border border-gold/20">
                 <Camera className="w-6 h-6 text-gold" />
               </div>
-              <h2 className="text-3xl font-display font-semibold text-secondary">
+              <h2 className="text-3xl font-display font-semibold text-gray-700">
                 Our Approach
               </h2>
             </div>
@@ -252,7 +252,7 @@ const About = () => {
               <div className="p-3 rounded-full bg-gold/10 border border-gold/20">
                 <Award className="w-6 h-6 text-gold" />
               </div>
-              <h2 className="text-3xl font-display font-semibold text-secondary">
+              <h2 className="text-3xl font-display font-semibold text-gray-700">
                 Why Choose Us
               </h2>
             </div>

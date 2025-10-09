@@ -111,7 +111,7 @@
 //     <main className="pt-20 min-h-screen bg-gradient-section">
 //       <div className="container mx-auto px-6 py-20">
 //         <div ref={heroRef} className="text-center mb-16">
-//           <h1 className="text-5xl md:text-7xl font-display font-bold text-secondary mb-6">
+//           <h1 className="text-5xl md:text-7xl font-display font-bold text-gray-700 mb-6">
 //             Our Team
 //           </h1>
 //           <p className="text-xl text-gold/90 max-w-3xl mx-auto">
@@ -163,7 +163,7 @@
 //                 </div>
 
 //                 <div className="p-6 text-center">
-//                   <h3 className="text-xl font-display font-semibold text-secondary mb-2">
+//                   <h3 className="text-xl font-display font-semibold text-gray-700 mb-2">
 //                     {member.name}
 //                   </h3>
 //                   <p className="text-gold/80">{member.role}</p>
@@ -291,7 +291,7 @@ const Team = () => {
     <main className="pt-20 min-h-screen bg-gradient-section">
       <div className="container mx-auto px-6 py-20">
         <div ref={heroRef} className="text-center mb-16">
-          <h1 className="text-5xl md:text-7xl font-display font-bold text-secondary mb-6">
+          <h1 className="text-5xl md:text-7xl font-display font-bold text-gray-700 mb-6">
             Our Team
           </h1>
           <p className="text-xl text-gold/90 max-w-3xl mx-auto">
@@ -313,7 +313,7 @@ const Team = () => {
                 </div>
 
                 <div className="p-6 text-center">
-                  <h3 className="text-xl font-display font-semibold text-secondary mb-2">
+                  <h3 className="text-xl font-display font-semibold text-gray-700 mb-2">
                     {member.name}
                   </h3>
                   <p className="text-gold/80 mb-4">{member.role}</p>

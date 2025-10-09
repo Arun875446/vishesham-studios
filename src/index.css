@@ -4,67 +4,68 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Vishesham Photography Brand Design System - Cinematic & Professional */
+/* Vishesham Photography - Cinematic Light Theme (Enhanced Contrast Edition) */
 
 @layer base {
   :root {
-    /* Core Brand Colors - Cinematic & Sophisticated */
-    --background: 20 14% 4%;
-    --foreground: 35 25% 96%;
+    /* Core Brand Colors - Balanced for contrast */
+    --background: 42 30% 98%;
+    --foreground: 25 25% 10%;
 
-    --card: 20 12% 8%;
-    --card-foreground: 35 25% 96%;
+    --card: 0 0% 100%;
+    --card-foreground: 25 25% 10%;
 
-    --popover: 20 12% 8%;
-    --popover-foreground: 35 25% 96%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 25% 10%;
 
-    /* Primary - Deep Charcoal for Elegance */
-    --primary: 20 14% 4%;
-    --primary-foreground: 35 25% 96%;
+    /* Primary - Rich Gold Tone */
+    --primary: 42 90% 45%;
+    --primary-foreground: 0 0% 100%;
 
-    /* Secondary - Warm Ivory */
-    --secondary: 35 25% 96%;
-    --secondary-foreground: 20 14% 4%;
+    /* Secondary - Ivory Base */
+    --secondary: 35 30% 94%;
+    --secondary-foreground: 25 25% 10%;
 
-    /* Gold Accent - Luxury Touch */
-    --gold: 41 85% 65%;
-    --gold-foreground: 20 14% 4%;
+    /* Gold Accent - Vibrant & Lux */
+    --gold: 42 95% 50%;
+    --gold-foreground: 0 0% 100%;
 
-    /* Rose Gold - Sophisticated Warmth */
-    --rose-gold: 15 40% 75%;
-    --rose-gold-foreground: 20 14% 4%;
+    /* Rose Gold - Warm Blend */
+    --rose-gold: 18 45% 60%;
+    --rose-gold-foreground: 25 20% 10%;
 
-    /* Muted - Professional Grays */
-    --muted: 20 8% 15%;
-    --muted-foreground: 35 15% 75%;
+    /* Muted Neutral */
+    --muted: 35 15% 90%;
+    --muted-foreground: 25 10% 30%;
 
-    --accent: 41 85% 65%;
-    --accent-foreground: 20 14% 4%;
+    /* Accent and Rings */
+    --accent: 42 95% 50%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 35 25% 96%;
 
-    --border: 20 8% 20%;
-    --input: 20 8% 15%;
-    --ring: 41 85% 65%;
+    --border: 35 10% 80%;
+    --input: 35 20% 92%;
+    --ring: 42 95% 50%;
 
     --radius: 0.75rem;
 
-    /* Cinematic Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(20 12% 8%) 50%, hsl(var(--gold) / 0.1) 100%);
-    --gradient-section: linear-gradient(180deg, hsl(var(--background)) 0%, hsl(20 8% 6%) 100%);
-    --gradient-overlay: linear-gradient(135deg, hsl(var(--primary) / 0.8) 0%, hsl(var(--gold) / 0.3) 100%);
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--gold) / 0.25) 0%, hsl(42 30% 98%) 50%, hsl(var(--rose-gold) / 0.15) 100%);
+    --gradient-section: linear-gradient(180deg, hsl(42 30% 98%) 0%, hsl(0 0% 100%) 100%);
+    --gradient-overlay: linear-gradient(135deg, hsl(var(--gold) / 0.15) 0%, hsl(var(--rose-gold) / 0.2) 100%);
 
-    /* Cinematic Shadows */
-    --shadow-cinematic: 0 25px 60px -15px hsl(var(--primary) / 0.6);
-    --shadow-gold-glow: 0 10px 40px -10px hsl(var(--gold) / 0.4);
-    --shadow-elegant: 0 15px 35px -5px hsl(var(--primary) / 0.3);
+    /* Shadows */
+    --shadow-cinematic: 0 12px 25px -10px hsl(0 0% 40% / 0.25);
+    --shadow-gold-glow: 0 8px 25px -8px hsl(var(--gold) / 0.4);
+    --shadow-elegant: 0 5px 15px -5px hsl(0 0% 30% / 0.15);
 
     /* Animation Timing */
     --transition-smooth: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
     
-    /* Typography Scale */
+    /* Typography */
     --font-display: 'Playfair Display', serif;
     --font-body: 'Inter', sans-serif;
   }
@@ -80,12 +81,22 @@
     font-family: var(--font-body);
   }
 
-  /* Smooth Scrolling for Cinematic Effect */
   html {
     scroll-behavior: smooth;
   }
 
-  /* Custom Scrollbar */
+  /* Headings - stronger contrast and cinematic presence */
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold;
+    color: hsl(var(--primary));
+    letter-spacing: 0.02em;
+  }
+
+  h1 { font-size: 2.25rem; line-height: 1.2; }
+  h2 { font-size: 1.875rem; line-height: 1.3; }
+  h3 { font-size: 1.5rem; line-height: 1.35; }
+
+  /* Scrollbar */
   ::-webkit-scrollbar {
     width: 6px;
   }
@@ -100,26 +111,26 @@
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: hsl(var(--gold) / 0.8);
+    background: hsl(var(--gold) / 0.9);
   }
 }
 
 @layer components {
-  /* Cinematic Button Variants */
+  /* Buttons */
   .btn-cinematic {
-    @apply relative px-8 py-4 bg-gradient-to-r from-gold/10 to-rose-gold/10 border border-gold/30 
-           text-gold font-medium rounded-lg backdrop-blur-sm transition-all duration-500
-           hover:from-gold/20 hover:to-rose-gold/20 hover:border-gold/50 hover:shadow-gold-glow
-           hover:scale-105 active:scale-95;
+    @apply relative px-8 py-4 bg-gradient-to-r from-gold/15 to-rose-gold/15 border border-gold/40 
+           text-foreground font-medium rounded-lg backdrop-blur-sm transition-all duration-500
+           hover:from-gold/30 hover:to-rose-gold/30 hover:border-gold/60 hover:shadow-gold-glow
+           hover:text-primary hover:scale-105 active:scale-95;
   }
 
   .btn-primary-cinematic {
     @apply relative px-8 py-4 bg-gradient-to-r from-gold to-rose-gold 
-           text-primary font-semibold rounded-lg transition-all duration-500
+           text-white font-semibold rounded-lg transition-all duration-500
            hover:shadow-gold-glow hover:scale-105 active:scale-95;
   }
 
-  /* Text Reveals for Cinematic Effect */
+  /* Text Reveal */
   .text-reveal {
     @apply opacity-0 translate-y-8;
   }
@@ -128,7 +139,7 @@
     @apply opacity-100 translate-y-0 transition-all duration-1000 ease-out;
   }
 
-  /* Image Hover Effects */
+  /* Image Hover */
   .image-hover {
     @apply relative overflow-hidden rounded-lg transition-transform duration-700 hover:scale-105;
   }
@@ -152,7 +163,27 @@
     @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8;
   }
 
-  /* Loading Animation */
+  /* Team Card Social Icons */
+  .team-card {
+    @apply relative bg-card text-card-foreground rounded-2xl shadow-elegant overflow-hidden transition-all duration-500;
+  }
+
+  .team-card:hover {
+    @apply shadow-gold-glow scale-[1.02];
+  }
+
+  .team-social-icon {
+    @apply w-10 h-10 flex items-center justify-center rounded-full transition-all duration-300;
+    color: hsl(var(--foreground));
+  }
+
+  .team-social-icon:hover {
+    color: hsl(var(--gold));
+    transform: scale(1.15);
+    filter: brightness(1.2);
+  }
+
+  /* Animation */
   @keyframes camera-focus {
     0%, 100% { transform: scale(1) rotate(0deg); }
     50% { transform: scale(1.1) rotate(5deg); }
@@ -162,7 +193,7 @@
     animation: camera-focus 2s ease-in-out infinite;
   }
 
-  /* Parallax Container */
+  /* Parallax */
   .parallax-container {
     @apply relative overflow-hidden;
   }

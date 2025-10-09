@@ -3,8 +3,8 @@
   --violet: rgb(255, 233, 122);
   --pink: rgb(0, 0, 0); */
   --purple: rgb(255, 215, 0); /* Gold */
-  --violet: rgb(255, 186, 73); /* Warm orange-gold */
-  --pink: rgb(255, 105, 180); /* Rose gold pink */
+  --violet: rgb(245, 157, 17); /* Warm orange-gold */
+  --pink: rgb(241, 82, 9); /* Rose gold pink */
 }
 
 @keyframes background-pan {

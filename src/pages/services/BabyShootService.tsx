@@ -80,7 +80,7 @@ const BabyShootService = () => {
 
         {/* Hero Section */}
         <div ref={heroRef} className="text-center mb-16">
-          <h1 className="text-5xl md:text-7xl font-display font-bold text-secondary mb-6">
+          <h1 className="text-5xl md:text-7xl font-display font-bold text-gray-700 mb-6">
             Baby Photography
           </h1>
           <p className="text-xl text-gold/90 max-w-3xl mx-auto">
@@ -91,7 +91,7 @@ const BabyShootService = () => {
         {/* Description */}
         <div ref={descriptionRef} className="max-w-4xl mx-auto mb-16">
           <div className="bg-card/50 backdrop-blur-sm rounded-lg p-8 shadow-elegant">
-            <h2 className="text-3xl font-display font-semibold text-secondary mb-6">
+            <h2 className="text-3xl font-display font-semibold text-gray-700 mb-6">
               Treasuring Early Moments
             </h2>
             <p className="text-muted-foreground leading-relaxed text-lg mb-6">
@@ -109,7 +109,7 @@ const BabyShootService = () => {
             </p>
             <div className="grid md:grid-cols-2 gap-6 mt-8">
               <div>
-                <h3 className="text-xl font-semibold text-secondary mb-3">
+                <h3 className="text-xl font-semibold text-gray-700 mb-3">
                   Session Types:
                 </h3>
                 <ul className="space-y-2 text-muted-foreground">
@@ -121,7 +121,7 @@ const BabyShootService = () => {
                 </ul>
               </div>
               <div>
-                <h3 className="text-xl font-semibold text-secondary mb-3">
+                <h3 className="text-xl font-semibold text-gray-700 mb-3">
                   Our Approach:
                 </h3>
                 <ul className="space-y-2 text-muted-foreground">
@@ -138,7 +138,7 @@ const BabyShootService = () => {
 
         {/* Gallery */}
         <div ref={galleryRef} className="mb-16">
-          <h2 className="text-4xl font-display font-bold text-secondary text-center mb-12">
+          <h2 className="text-4xl font-display font-bold text-gray-700 text-center mb-12">
             Baby Photography Portfolio
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

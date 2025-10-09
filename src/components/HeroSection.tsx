@@ -196,7 +196,6 @@ import kid from "../assets/kid.png";
 import thirteen from "../assets/13.png";
 import babe from "../assets/babe.png";
 
-
 gsap.registerPlugin(ScrollTrigger);
 
 const HeroSection = () => {

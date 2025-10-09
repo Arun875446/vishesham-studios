@@ -122,7 +122,7 @@ const ServicesShowcase = () => {
     <section ref={sectionRef} className="py-24 bg-gradient-section">
       <div className="container mx-auto px-6">
         <div ref={titleRef} className="text-center mb-16">
-          <h2 className="text-4xl md:text-6xl font-display font-bold text-secondary mb-6">
+          <h2 className="text-4xl md:text-6xl font-display font-bold text-gray-700 mb-6">
             Our Services
           </h2>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
@@ -151,7 +151,7 @@ const ServicesShowcase = () => {
 
                 <div className="p-8">
                   <div className="flex items-start justify-between mb-4">
-                    <h3 className="text-2xl font-display font-semibold text-secondary group-hover:text-gold transition-colors duration-300">
+                    <h3 className="text-2xl font-display font-semibold text-gray-700 group-hover:text-gold transition-colors duration-300">
                       {service.title}
                     </h3>
                     <ArrowRight className="w-6 h-6 text-gold opacity-0 group-hover:opacity-100 transform translate-x-2 group-hover:translate-x-0 transition-all duration-300" />

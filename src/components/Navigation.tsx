@@ -544,7 +544,7 @@ const Navigation = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo with sparkle effect */}
           <Link to="/" className="flex items-center space-x-3">
-            <h1 className="text-2xl md:text-3xl font-display font-bold">
+            <h1 className="text-xl md:text-2xl font-display font-bold">
               <span className="magic relative inline-block">
                 {/* sparkle stars */}
                 <span className="magic-star absolute">
@@ -562,7 +562,7 @@ const Navigation = () => {
                     <path d="M256 0l51 205h205l-166 122 64 205-166-122-166 122 64-205-166-122h205z" />
                   </svg>
                 </span>
-                <span className="magic-text">Vishesham</span>
+                <span className="magic-text">Vishesham Stories</span>
               </span>
             </h1>
           </Link>

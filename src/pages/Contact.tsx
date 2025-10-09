@@ -83,7 +83,7 @@ const Contact = () => {
     <main className="pt-20 min-h-screen bg-gradient-section">
       <div className="container mx-auto px-6 py-20">
         <div ref={heroRef} className="text-center mb-16">
-          <h1 className="text-5xl md:text-7xl font-display font-bold text-secondary mb-6">
+          <h1 className="text-5xl md:text-7xl font-display font-bold text-gray-700 mb-6">
             Contact Us
           </h1>
           <p className="text-xl text-gold/90 max-w-3xl mx-auto">
@@ -97,7 +97,7 @@ const Contact = () => {
             ref={formRef}
             className="bg-card/50 backdrop-blur-sm rounded-lg p-8 shadow-elegant"
           >
-            <h2 className="text-3xl font-display font-semibold text-secondary mb-6">
+            <h2 className="text-3xl font-display font-semibold text-gray-700 mb-6">
               Get In Touch
             </h2>
             <form onSubmit={handleSubmit} className="space-y-6">
@@ -181,7 +181,7 @@ const Contact = () => {
           {/* Contact Information */}
           <div ref={infoRef} className="space-y-8">
             <div className="bg-card/50 backdrop-blur-sm rounded-lg p-8 shadow-elegant">
-              <h2 className="text-3xl font-display font-semibold text-secondary mb-6">
+              <h2 className="text-3xl font-display font-semibold text-gray-700 mb-6">
                 Contact Information
               </h2>
 
@@ -191,7 +191,7 @@ const Contact = () => {
                     <Mail className="w-6 h-6 text-gold" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-secondary mb-1">Email</h3>
+                    <h3 className="font-semibold text-gray-700 mb-1">Email</h3>
                     <p className="text-muted-foreground">hello@vishesham.com</p>
                   </div>
                 </div>
@@ -201,7 +201,7 @@ const Contact = () => {
                     <Phone className="w-6 h-6 text-gold" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-secondary mb-1">Phone</h3>
+                    <h3 className="font-semibold text-gray-700 mb-1">Phone</h3>
                     <p className="text-muted-foreground">+91 98765 43210</p>
                   </div>
                 </div>
@@ -211,7 +211,7 @@ const Contact = () => {
                     <MapPin className="w-6 h-6 text-gold" />
                   </div>
                   <div>
-                    <h3 className="font-semibold text-secondary mb-1">
+                    <h3 className="font-semibold text-gray-700 mb-1">
                       Location
                     </h3>
                     <p className="text-muted-foreground">
@@ -225,7 +225,7 @@ const Contact = () => {
             </div>
 
             <div className="bg-card/50 backdrop-blur-sm rounded-lg p-8 shadow-elegant">
-              <h2 className="text-2xl font-display font-semibold text-secondary mb-6">
+              <h2 className="text-2xl font-display font-semibold text-gray-700 mb-6">
                 Follow Us
               </h2>
               <div className="flex space-x-4">
