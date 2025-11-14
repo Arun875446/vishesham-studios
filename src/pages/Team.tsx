@@ -182,15 +182,18 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Instagram, Facebook, Twitter, Linkedin } from "lucide-react";
+import saran from "@/assets/team/sarano.jpg";
+import varsha from "@/assets/team/varshao.jpg";
+import jerlin from "@/assets/team/jerlin.jpg";
+import sathya from "@/assets/team/sathyao.jpg";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const teamMembers = [
   {
-    name: "Arjun Sharma",
-    role: "Lead Photographer",
-    image:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&h=300&fit=crop&crop=face",
+    name: "Sri Sharan Ram",
+    role: "Chief Cinematographer",
+    image: saran,
     socials: {
       instagram: "#",
       facebook: "#",
@@ -199,10 +202,9 @@ const teamMembers = [
     },
   },
   {
-    name: "Priya Patel",
-    role: "Wedding Specialist",
-    image:
-      "https://images.pexels.com/photos/31024751/pexels-photo-31024751.jpeg",
+    name: "Amirthavarshini",
+    role: "Creative Head",
+    image: varsha,
     socials: {
       instagram: "#",
       facebook: "#",
@@ -211,10 +213,9 @@ const teamMembers = [
     },
   },
   {
-    name: "Vikram Singh",
-    role: "Portrait Artist",
-    image:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop&crop=face",
+    name: "Lakshmi Narayanan",
+    role: "Cinematographer",
+    image: sathya,
     socials: {
       instagram: "#",
       facebook: "#",
@@ -223,22 +224,9 @@ const teamMembers = [
     },
   },
   {
-    name: "Ananya Gupta",
-    role: "Event Photographer",
-    image:
-      "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=300&h=300&fit=crop&crop=face",
-    socials: {
-      instagram: "#",
-      facebook: "#",
-      twitter: "#",
-      linkedin: "#",
-    },
-  },
-  {
-    name: "Rohit Kumar",
-    role: "Creative Director",
-    image:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=300&h=300&fit=crop&crop=face",
+    name: "Jerlin jersha",
+    role: "Editor",
+    image: jerlin,
     socials: {
       instagram: "#",
       facebook: "#",
