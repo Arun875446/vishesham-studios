@@ -12,13 +12,12 @@
 
 // export default Index;
 import HeroSection from "@/components/HeroSection";
-import ServicesShowcase from "@/components/ServicesShowcase";
-
+import ShowCase from "@/components/ShowCase";
 const Index = () => {
   return (
     <main className="min-h-screen">
       <HeroSection />
-      <ServicesShowcase />
+      <ShowCase />
     </main>
   );
 };

@@ -1,3 +1,4 @@
+/* Camera pulse */
 @keyframes pulse-scale {
   0%,
   100% {
@@ -13,6 +14,7 @@
   animation: pulse-scale 1.5s infinite;
 }
 
+/* Fade up for subtext */
 @keyframes fadeUp {
   0% {
     opacity: 0;
@@ -26,7 +28,11 @@
 .animate-fadeUp {
   animation: fadeUp 1s ease-out forwards;
 }
+.delay-500 {
+  animation-delay: 0.5s;
+}
 
+/* Floating particles */
 @keyframes float {
   0% {
     transform: translateY(0) translateX(0);
@@ -45,6 +51,7 @@
   animation: float infinite ease-in-out;
 }
 
+/* Gradient moving overlay */
 @keyframes gradientMove {
   0% {
     background-position: 0% 50%;
@@ -60,20 +67,8 @@
   background-size: 200% 200%;
   animation: gradientMove 6s ease infinite;
 }
-@keyframes fadeUp {
-  0% {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-.animate-fadeUp {
-  animation: fadeUp 1s ease-out forwards;
-}
 
+/* Gradient flow on text */
 @keyframes gradientFlow {
   0% {
     background-position: 0% 50%;
@@ -88,4 +83,20 @@
 .animate-gradientFlow {
   background-size: 200% 200%;
   animation: gradientFlow 4s ease infinite;
+}
+
+/* Handwriting text animation */
+.stroke-text {
+  animation: write 2s ease forwards;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  paint-order: stroke; /* prevents double stroke */
+  shape-rendering: geometricPrecision;
+  text-rendering: optimizeLegibility;
+}
+
+@keyframes write {
+  to {
+    stroke-dashoffset: 0;
+  }
 }
